@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Bam 💌</title>
+
+  <!-- Aesthetic Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- ⏳ COUNTDOWN SCREEN -->
+<div id="countdown-screen" class="center">
+  <div class="card">
+    <h1>💖 Countdown to Surprise</h1>
+
+    <h2 id="timer">Loading...</h2>
+
+    <p>Wait for the special moment 💌</p>
+  </div>
+</div>
+
+<!-- 💌 ENVELOPE SCREEN -->
+<div id="envelope-screen">
+  <div class="envelope" onclick="openEnvelope()">
+    <div class="flap"></div>
+    <div class="body"></div>
+    <p>Tap to open the letter 💌</p>
+  </div>
+</div>
+
+<!-- 💖 MESSAGE BEFORE QUIZ -->
+<div id="message-screen" class="hidden">
+  <div class="card">
+    <h1>Hi Bam 💖</h1>
+    <p>
+      Before you can read my letter…<br>
+      you need to answer some questions about us 🥺💌
+    </p>
+    <button onclick="startQuiz()">Start Questions</button>
+  </div>
+</div>
+
+<!-- 💕 QUIZ SCREEN -->
+<div id="quiz-screen" class="hidden">
+  <div class="card">
+    <h2 id="question"></h2>
+
+    <input type="text" id="answer" placeholder="Your answer..." />
+
+    <button onclick="checkAnswer()">Submit</button>
+
+    <p id="feedback"></p>
+  </div>
+</div>
+
+<!-- 💌 LETTER POPUP -->
+<div id="letter-screen" class="hidden popup">
+  <div class="letter-card scroll">
+
+    <h1>💌 Happy Birthday Bambam!!</h1>
+
+    <p>
+      Happy birthday, my love ❤️
+
+I just want to start by saying how thankful I am that you were born, because if you were not here, my life would not be the same. You make my days brighter and my heart feel so full. Every time I talk to you, laugh with you, or even just think about you, I feel so lucky to have you in my life.
+
+You are not just my boyfriend, you are also my best friend. You are the person I can tell everything to, the one who understands me even when I cannot explain myself well. You listen to me, you care for me, and you always try your best to make me happy. That means so much to me, more than I can fully explain.
+
+I love the way you smile, the way you laugh, and even the little things you do without noticing. I love how you make me feel safe and calm. When I am with you, I feel like everything is okay. You give me comfort just by being there, and that is something very special.
+
+On your birthday, I want you to know how important you are to me. I hope you feel loved today, not just by me but by everyone around you. You deserve all the good things in life because you have such a kind and caring heart. I wish for you to have good health, happiness, and success in everything you do.
+
+I also want to say thank you for being patient with me, for staying with me, and for choosing me every day. Love is not always easy, but with you, it feels worth it. I am happy to grow with you, to learn with you, and to build memories with you that we will remember forever.
+
+I am excited for all the days we will still share together. More laughs, more talks, more simple moments that turn into special memories. No matter what happens, I will always be here for you, supporting you and loving you with all my heart.
+
+Again, happy birthday, my bambam. I love you so much, more than words can say 💖
+
+    </p>
+
+    <h2>💖 I love you, Bam</h2>
+
+  </div>
+</div>
+
+<!-- 🎉 FINAL MESSAGE -->
+<div id="final-screen" class="hidden">
+  <div class="card glow">
+    <h1>💌 You did it Bam!</h1>
+    <p>You unlocked my birthday message 💖</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
